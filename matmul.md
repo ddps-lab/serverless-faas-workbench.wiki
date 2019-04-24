@@ -1,7 +1,8 @@
 ## MatMul(Matrix Multiplication)
 **Library** : numpy, time
  - aws : build your deployment package
-numpy
+
+[aws-build-deployment-package](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/aws-build-deployment-package) -> numpy
 
  - google : requirements.txt 
 ```
@@ -20,6 +21,7 @@ six==1.12.0
 numpy
 ```
 **Input**(test-event) example:
+
 N is matrix size
 ```json
 {
