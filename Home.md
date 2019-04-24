@@ -1,4 +1,4 @@
-## FunctionBench workloads list
+## FunctionBench workbench list
 ### 1. CPU & Memory
  - [Float Operations(sin, cos, sqrt)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/float-operation)
  - [MatMul(square matrix multiplication)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/matmul)
