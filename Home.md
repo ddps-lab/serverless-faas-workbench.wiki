@@ -1,0 +1,21 @@
+## FunctionBench workloads list
+### 1. CPU & Memory
+ - Float Operations(sin, cos, sqrt)
+ - MatMul(square matrix multiplication)
+ - Linpack(solve linear equations Ax = b)
+ - Image Processing
+ - Video Processing
+ - Feature Generation
+ - Model Training
+ - Model Serving
+    - Video Face Detection - Cascade Classifier
+    - Classification Image - CNN
+    - Generating Names- RNN
+    - Prediction Reviews - LR
+ 
+### 2. Disk
+ - dd
+
+### 3. Network
+ - iPerf3
+ - Cloud storage service download-upload
