@@ -4,7 +4,7 @@
 **Input**(test-event) example:
 ```json
 {
-    "N": 1000000
+    "N": [NUMBER]
 }
 ```
 **Output** : latency
