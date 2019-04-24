@@ -1,5 +1,5 @@
 ## Image Processing
-**Library** : boto3, time, uuid, Pillow
+**Library** : (boto3 / azure.functions, azure.storage.file / google.cloud.storage), time, uuid, Pillow
  - aws : build your deployment package
 
 [aws-build-deployment-package](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/aws-build-deployment-package) -> pillow
