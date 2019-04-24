@@ -30,9 +30,9 @@ cryptography==2.0
 numpy
 pillow
 ```
-**Workload Input**: Video
+**Workload Input**: Image
 
-**Workload Output**: Video
+**Workload Output**: Image
 
 **Lambda Payload**(test-event) example:
 ```json
