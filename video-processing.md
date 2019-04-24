@@ -25,8 +25,11 @@ cryptography==2.0
 numpy
 opencv-python
 ```
+**Workload Input**: Video
 
-**Input**(test-event) example:
+**Workload Output**: Video
+
+**Lambda payload**(test-event) example:
 ```json
 {
     "input_bucket": [INPUT_BUCKET_NAME],
@@ -40,4 +43,4 @@ for record in event['Records']:
    bucket = record['s3']['bucket']['name']
    key = record['s3']['object']['key']
 ```
-**Output** : latency
+**Lambda Output** : latency
