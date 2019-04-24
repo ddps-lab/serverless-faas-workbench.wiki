@@ -2,10 +2,12 @@
 **Library** : numpy, time
  - aws : build your deployment package
 numpy
+
  - google : requirements.txt 
 ```
 numpy
 ```
+
  - azure : requirements.txt
 ```
 az==0.1.0.dev1
