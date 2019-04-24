@@ -3,6 +3,7 @@
  - aws : build your deployment package
 
 [aws-build-deployment-package](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/aws-build-deployment-package) -> pillow
+
 Tried the commands and install package
 ```bash
 sudo yum install -y libjpeg-devel zlib-devel
