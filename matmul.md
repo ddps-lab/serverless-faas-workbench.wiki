@@ -25,7 +25,7 @@ numpy
 N is matrix size
 ```json
 {
-    "N": 2000
+    "N": [MATRIX_SIZE]
 }
 ```
 **Output** : latency
