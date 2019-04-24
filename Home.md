@@ -2,7 +2,7 @@
 ### 1. CPU & Memory
  - [Float Operations(sin, cos, sqrt)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/float-operation)
  - [MatMul(square matrix multiplication)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/matmul)
- - Linpack(solve linear equations Ax = b)
+ - [Linpack(solve linear equations Ax = b)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/linpack)
  - Image Processing
  - Video Processing
  - Feature Generation
