@@ -13,7 +13,7 @@ The FunctionBench is composed of micro benchmark and application workload; the m
  - Feature Generation
  - Model Training
  - Model Serving
-    - Video Face Detection - Cascade Classifier
+    - [Video Face Detection - Cascade Classifier](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-face-detection)
     - Classification Image - CNN
     - Generating Names- RNN
     - Prediction Reviews - LR
