@@ -1,4 +1,4 @@
-# FunctionBench
+![function_bench_title](https://user-images.githubusercontent.com/10591350/56712288-ec495780-6768-11e9-96a4-99f6ed9b3c9c.png)
 A Suite of Workloads for Serverless Cloud Function Service
 
 The FunctionBench is composed of micro benchmark and application workload; the micro-benchmark uses simple system calls to measure performance of resources exclusively, and the application-benchmark represents realistic data-oriented applications that generally utilize various resources together. With the introduction of FunctionBench, we believe that researchers can easily deploy function applications to evaluate their proposed systems and algorithms justly. To the best of our knowledge, the proposed FunctionBench is the first publicly available realistic FaaS workload suites that are ready to be deployed on public cloud services.
