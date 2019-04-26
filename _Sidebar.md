@@ -11,3 +11,4 @@
   * [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
 * network
   * [iperf3](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/iperf3)
+  * [cloud storage](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/cloud-storage)
