@@ -5,4 +5,5 @@
   * [linpack](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/linpack)
   * [image-processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/image-processing)
   * [video-processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-processing)
+  * [classification-image-cnn](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/classification-image)
   * [video-face-detection](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-face-detection)
