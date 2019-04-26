@@ -27,13 +27,20 @@ AWSLambdaVPCAccessExecutionRole
 
 **Lambda payload**(test-event) example:
 
+server_ip : EC2 internal ip 
+server_port : iperf3 server port
+
+reverse options : True or False
+We can let a client(Lambda) work as either a data uploader(default / False) or downloader(with -R options / True).
+ - True : downloader
+ - False : uploader
+
 ```json
 {
     "server_ip": [SERVER_IP],
     "server_port": [SERVER_PORT],
     "test_time": [NUMBER_OF_TEST_TIME],
-    "reverse" : [REVERSE_OPTION] # True or False
-}
+    "reverse" : [REVERSE_OPTION] 
 ```
 ```
 **Lambda Output** : network sender and recevier bandwidth
