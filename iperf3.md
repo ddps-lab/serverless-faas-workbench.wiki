@@ -7,12 +7,13 @@
 ![image](https://user-images.githubusercontent.com/10591350/56786966-d48bd500-6835-11e9-9e34-695d65569854.png)
 2. Configure your Security Group
 ![image](https://user-images.githubusercontent.com/10591350/56786950-c76ee600-6835-11e9-96bd-6a459a7f50b1.png)
-3. Check your EC2 internal-ip 
+3. Check your EC2 internal-ip (ex : 172.31.XX.XX)
 4. Install iperf3
 ```bash
 sudo yum -y install iperf3
 ```
 5. Start iperf3 server
+default port : 5201
 ```bash
 sudo iperf3 -s -p [PORT]
 ```
