@@ -10,4 +10,4 @@
 * disk
   * [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
 * network
-  * [iperf](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/iperf3)
+  * [iperf3](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/iperf3)
