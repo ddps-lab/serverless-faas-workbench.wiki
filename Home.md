@@ -23,4 +23,4 @@ The FunctionBench is composed of micro benchmark and application workload; the m
 
 ### 3. Network
  - [iPerf3](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/iperf3)
- - Cloud storage service download-upload
+ - [Cloud storage service download-upload](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/cloud-storage)
