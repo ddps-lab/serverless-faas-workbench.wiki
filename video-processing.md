@@ -30,6 +30,8 @@ opencv-python
 **Workload Output**: Video
 
 **Lambda payload**(test-event) example:
+
+video file : [SampleVideo_1280X720_10mb.mp4](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/video/SampleVideo_1280x720_10mb.mp4) or https://sample-videos.com/ download
 ```json
 {
     "input_bucket": [INPUT_BUCKET_NAME],
