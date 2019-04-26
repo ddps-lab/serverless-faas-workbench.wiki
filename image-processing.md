@@ -36,7 +36,7 @@ pillow
 
 **Lambda Payload**(test-event) example:
 
-image : [image](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/image/image.jpg) or https://www.pexels.com/royalty-free-images/
+image : [image.jpg](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/image/image.jpg) or https://www.pexels.com/royalty-free-images/
 ```json
 {
     "input_bucket": [INPUT_BUCKET_NAME],
