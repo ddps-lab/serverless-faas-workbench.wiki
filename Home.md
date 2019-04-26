@@ -19,7 +19,7 @@ The FunctionBench is composed of micro benchmark and application workload; the m
     - Prediction Reviews - LR
  
 ### 2. Disk
- - dd
+ - [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
 
 ### 3. Network
  - iPerf3
