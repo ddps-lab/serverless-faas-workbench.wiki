@@ -37,7 +37,7 @@ model_object_key : [haarcascade_frontalface_default.xml](https://github.com/kmu-
 ```json
 {
     "input_bucket": [INPUT_BUCKET_NAME],
-    "key": [VIDEO_FILE_NAME],
+    "object_key": [VIDEO_FILE_NAME],
     "output_bucket": [OUTPUT_BUCKET_NAME],
     "model_bucket": [MODEL_BUCKET_NAME],
     "model_object_key": [MODEL_OBJECT_KEY]
