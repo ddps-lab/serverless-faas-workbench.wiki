@@ -7,3 +7,5 @@
   * [video-processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-processing)
   * [video-face-detection](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-face-detection)
   * [classification-image](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/classification-image)
+* disk
+  * [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
