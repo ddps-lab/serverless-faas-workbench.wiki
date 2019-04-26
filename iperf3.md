@@ -27,13 +27,19 @@ AWSLambdaVPCAccessExecutionRole
 
 **Lambda payload**(test-event) example:
 
+[iperf3 doc](https://iperf.fr/iperf-doc.php)
+
 server_ip : EC2 internal ip 
+
 server_port : iperf3 server port
 
 reverse options : True or False
+
 We can let a client(Lambda) work as either a data uploader(default / False) or downloader(with -R options / True).
  - True : downloader
  - False : uploader
+
+test_time : Sets the interval time in seconds between periodic bandwidth, jitter, and loss reports. 
 
 ```json
 {
