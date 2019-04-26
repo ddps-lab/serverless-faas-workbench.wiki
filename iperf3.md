@@ -34,8 +34,7 @@ server_ip : EC2 internal ip
 server_port : iperf3 server port
 
 reverse options : True or False
-
-We can let a client(Lambda) work as either a data uploader(default / False) or downloader(with -R options / True).
+ - We can let a client(Lambda) work as either a data uploader(default / False) or downloader(with -R options / True).
  - True : downloader
  - False : uploader
 
