@@ -40,14 +40,14 @@ image : [image.jpg](https://github.com/kmu-bigdata/serverless-faas-workbench/blo
 ```json
 {
     "input_bucket": [INPUT_BUCKET_NAME],
-    "key": [IMAGE_FILE_NAME],
+    "object_key": [IMAGE_FILE_NAME],
     "output_bucket": [OUTPUT_BUCKET_NAME],
 }
 ```
 or Storage service trigger example(AWS S3):
 ```python
 for record in event['Records']:
-   bucket = record['s3']['bucket']['name']
-   key = record['s3']['object']['key']
+   input_bucket = record['s3']['bucket']['name']
+   object_key = record['s3']['object']['key']
 ```
 **Lambda Output** : latency
