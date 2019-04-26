@@ -31,7 +31,9 @@ opencv-python
 
 **Lambda payload**(test-event) example:
 
-model_object_key : [haarcascade_frontalface_default.xml](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/aws/cpu-memory/model_serving/ml_video_face_detection/haarcascade_frontalface_default.xml)
+video file : [SampleVideo_1280X720_10mb.mp4](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/video/SampleVideo_1280x720_10mb.mp4) or https://sample-videos.com/ download
+
+model_object_key : [haarcascade_frontalface_default.xml](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/model/haarcascade_frontalface_default.xml)
 ```json
 {
     "input_bucket": [INPUT_BUCKET_NAME],
