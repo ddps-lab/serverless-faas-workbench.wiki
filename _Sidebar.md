@@ -7,7 +7,7 @@
   * [video-processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-processing)
   * [video-face-detection](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-face-detection)
   * [classification-image](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/classification-image)
-  * generating-names-rnn(https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/generating-names-rnn)
+  * [generating-names-rnn](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/generating-names-rnn)
   * [ml-lr-prediction](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/ml_lr_prediction)
 * disk
   * [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
