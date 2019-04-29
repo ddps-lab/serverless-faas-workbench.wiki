@@ -38,6 +38,8 @@ scikit-learn
 
 x : text (example : 'The ambiance is magical. The food and service was nice! The lobster and cheese was to die for and our steaks were cooked perfectly.'  
 
+dataset : amazon fine food reviews [reviews10mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews10mb.csv), [reviews20mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews20mb.csv), [reviews50mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews50mb.csv), [reviews100mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews100mb.csv) or https://snap.stanford.edu/data/web-FineFoods.html
+
 model_object_key : 
 ```json
 {
