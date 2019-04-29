@@ -36,22 +36,17 @@ scikit-learn
 
 **Lambda payload**(test-event) example:
 
-x : text (example : 'The food and service was nice! The lobster and cheese was to die for and our steaks were cooked perfectly.'  
+x : text (example : 'The ambiance is magical. The food and service was nice! The lobster and cheese was to die for and our steaks were cooked perfectly.'  
 
 model_object_key : 
 ```json
 {
-    "input_bucket": [INPUT_BUCKET_NAME],
-    "object_key": [],
-    "output_bucket": [OUTPUT_BUCKET_NAME],
+    "x": [TEST_DATA],
+    "dataset_object_key": [DATASET_OBJECT_KEY],
+    "dataset_bucket": [DATASET_BUCKET_NAME],
     "model_bucket": [MODEL_BUCKET_NAME],
     "model_object_key": [MODEL_OBJECT_KEY]
 }
 ```
-or Storage service trigger example(AWS S3):
-```python
-for record in event['Records']:
-   input_bucket = record['s3']['bucket']['name']
-   object_key = record['s3']['object']['key']
-```
-**Lambda Output** : latency
+
+**Lambda Output** : prediction, latency
