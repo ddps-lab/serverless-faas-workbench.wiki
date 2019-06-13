@@ -19,13 +19,13 @@ Get-job-status ([code](https://github.com/kmu-bigdata/serverless-faas-workbench/
 
 ![image](https://user-images.githubusercontent.com/10591350/59397465-aa7f7980-8dc7-11e9-9155-7ab3f3d44379.png)
 
-** Workload Input** : Text
+**Workload Input** : Text
 
-** Workload Output** : Text
+**Workload Output** : Text
 
-** Lambda payload**(test-event) example:
+**Lambda payload**(test-event) example:
 
-dataset_object_key : amazon fine food reviews which is needed partition file [reviews10mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews10mb.csv), [reviews20mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews20mb.csv), [reviews50mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews50mb.csv), [reviews100mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews100mb.csv) or https://snap.stanford.edu/data/web-FineFoods.html
+Datset-bucket is stored amazon-fine-food-reviews dataset which is needed one more partition file [reviews10mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews10mb.csv), [reviews20mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews20mb.csv), [reviews50mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews50mb.csv), [reviews100mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews100mb.csv) or https://snap.stanford.edu/data/web-FineFoods.html
 
 ```json
 {
