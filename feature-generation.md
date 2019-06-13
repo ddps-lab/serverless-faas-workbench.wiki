@@ -24,8 +24,14 @@ Get-job-status ([code](https://github.com/kmu-bigdata/serverless-faas-workbench/
 ** Workload Output** : Text
 
 ** Lambda payload**(test-event) example:
+
+dataset_object_key : amazon fine food reviews which is needed partition file [reviews10mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews10mb.csv), [reviews20mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews20mb.csv), [reviews50mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews50mb.csv), [reviews100mb.csv](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/dataset/amzn_fine_food_reviews/reviews100mb.csv) or https://snap.stanford.edu/data/web-FineFoods.html
+
 ```json
 {
-    "bucket": "kmu-serverless-feature-extract"
+    "bucket": "[DATASET-BUCKET]"
 }
 ```
+
+### Result
+![image](https://user-images.githubusercontent.com/10591350/59405051-0fe16380-8de4-11e9-96bc-f6469d152d96.png)
