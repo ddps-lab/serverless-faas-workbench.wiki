@@ -16,6 +16,53 @@ Feature Reducer ([code](https://github.com/kmu-bigdata/serverless-faas-workbench
 Get-job-status ([code](https://github.com/kmu-bigdata/serverless-faas-workbench/blob/master/aws/cpu-memory/feature_generation/get_job_status/lambda_function.py)) Check for number of s3 object in bucket.
 
 ### Step Functions
+step function state machine code
+```json
+{
+  "StartAt": "OrcheStrator",
+  "States": {
+    "OrcheStrator": {
+      "Type": "Task",
+      "Resource": [ORCHESTRATOR-FUNCTION-ARN],
+      "ResultPath": "$.num_of_file",
+      "Next": "Wait X Seconds"
+    },
+    "Wait X Seconds": {
+      "Type": "Wait",
+      "Seconds": 12,
+      "Next": "Get Job Status"
+    },
+    "Get Job Status": {
+      "Type": "Task",
+      "Resource": [GET-JOB-STATUS-FUNTION-ARN],
+      "Next": "Job Complete?",
+      "InputPath": "$.num_of_file",
+      "ResultPath": "$"
+    },
+    "Job Complete?": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.status",
+          "StringEquals": "FAILED",
+          "Next": "Wait X Seconds"
+        },
+        {
+           "Variable": "$.status",
+           "StringEquals": "SUCCEEDED",
+           "Next": "Feature Reducer"
+        }
+      ],
+      "Default": "Wait X Seconds"
+    },
+    "Feature Reducer": {
+      "Type": "Task",
+      "Resource": [FEATURE-REDUCER-FUNCTION-ARN],
+      "End": true
+    }
+  }
+}
+```
 
 ![image](https://user-images.githubusercontent.com/10591350/59397465-aa7f7980-8dc7-11e9-9155-7ab3f3d44379.png)
 
