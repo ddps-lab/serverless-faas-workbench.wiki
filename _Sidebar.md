@@ -15,6 +15,7 @@
   * [ml-lr-prediction](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/ml_lr_prediction)
 * disk
   * [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
+  * [gzip-compression](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/gzip-compression)
 * network
   * [iperf3](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/iperf3)
   * [cloud storage](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/cloud-storage)
