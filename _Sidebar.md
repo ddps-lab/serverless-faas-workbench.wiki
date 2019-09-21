@@ -3,6 +3,7 @@
   * [float](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/float-operation)
   * [matmul](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/matmul)
   * [linpack](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/linpack)
+  * [chameleon](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/chameleon)
   * [image-processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/image-processing)
   * [video-processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-processing)
   * [feature-generation](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/feature-generation)
