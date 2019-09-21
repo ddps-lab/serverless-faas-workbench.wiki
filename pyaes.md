@@ -12,6 +12,7 @@ Pyaes benchmark that performs private key-based encryption and decryption. It is
 (encrypt message ciphertext) 
 ���������単}�����6�����     va��m��Puf/wf1��    2�A��O;R�טi�et�,=xƴ�oe���xa%0b
 ```
+<img src='https://user-images.githubusercontent.com/10591350/65368805-9d084400-dc80-11e9-8937-d014a3352f5a.png' width=800px>
 
 **Input**(test-event) example:
 ```json
