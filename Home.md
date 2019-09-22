@@ -8,6 +8,8 @@ The FunctionBench is composed of micro benchmark and application workload; the m
  - [Float Operations(sin, cos, sqrt)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/float-operation)
  - [MatMul(square matrix multiplication)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/matmul)
  - [Linpack(solve linear equations Ax = b)](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/linpack)
+ - [Chameleon](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/chameleon)
+ - [MapReduce](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/mapreduce)
  - [Image Processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/image-processing)
  - [Video Processing](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/video-processing)
  - [Feature Generation](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/feature-generation)
@@ -20,7 +22,7 @@ The FunctionBench is composed of micro benchmark and application workload; the m
  
 ### 2. Disk
  - [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
- - [gzip-compression](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/gzip)
+ - [gzip-compression](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/gzip-compression)
 
 ### 3. Network
  - [iPerf3](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/iperf3)
