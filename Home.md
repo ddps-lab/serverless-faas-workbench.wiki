@@ -20,6 +20,7 @@ The FunctionBench is composed of micro benchmark and application workload; the m
  
 ### 2. Disk
  - [dd](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/dd)
+ - [gzip-compression](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/gzip)
 
 ### 3. Network
  - [iPerf3](https://github.com/kmu-bigdata/serverless-faas-workbench/wiki/iperf3)
